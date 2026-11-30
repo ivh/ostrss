@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.osthammar.se/nyheter/</id>
     <title>Östhammars kommun – Nyheter</title>
-    <updated>2026-11-26T12:00:00.000Z</updated>
+    <updated>2026-11-30T12:00:00.000Z</updated>
     <generator>ostrss (https://github.com/ivh/ostrss)</generator>
     <author>
         <name>ostrss (inofficiellt)</name>
@@ -12,6 +12,13 @@
     <link rel="self" href="https://ivh.github.io/ostrss/atom.xml"/>
     <subtitle>Inofficiellt RSS-flöde för nyheter från Östhammars kommun (osthammar.se). Detta flöde är community-genererat och drivs inte av kommunen.</subtitle>
     <rights>Innehåll © Östhammars kommun. Inofficiellt flöde genererat av ostrss.</rights>
+    <entry>
+        <title type="html"><![CDATA[Test av varningslarmet Se Alert - viktigt meddelande till din telefon]]></title>
+        <id>https://www.osthammar.se/nyheter/2026/test-av-varningslarmet-se-alert---viktigt-meddelande-till-din-telefon/</id>
+        <link href="https://www.osthammar.se/nyheter/2026/test-av-varningslarmet-se-alert---viktigt-meddelande-till-din-telefon/"/>
+        <updated>2026-11-30T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Den 7 december klockan 15 testas varningslarmet SE-Alert för första gången i hela Sverige. Har du en uppdaterad smart mobil kommer du att få en notis med en skarp ljudsignal och vibration. Det gäller även om du har telefonen på ljudlöst.]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Nya prover tas från vraken i hamnen i Öregrund]]></title>
         <id>https://www.osthammar.se/nyheter/2026/nya-prover-tas-fran-vraken-i-hamnen-i-oregrund/</id>
@@ -74,12 +81,5 @@
         <link href="https://www.osthammar.se/nyheter/2026/valkommen-mika--var-nya-finskasamordare/"/>
         <updated>2026-11-12T12:00:00.000Z</updated>
         <summary type="html"><![CDATA[Mikas eget intresse för det finska språket har vuxit fram över tid. Nu tar han sig an uppdraget att samordna kommunens arbete inom finskt förvaltningsområde.]]></summary>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Utbildning i reservkraft tryggar viktiga samhällsfunktioner]]></title>
-        <id>https://www.osthammar.se/nyheter/2026/utbildning-i-reservkraft-tryggar-viktiga-samhallsfunktioner/</id>
-        <link href="https://www.osthammar.se/nyheter/2026/utbildning-i-reservkraft-tryggar-viktiga-samhallsfunktioner/"/>
-        <updated>2026-11-12T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Nu har vi genomfört en gedigen tvådagarsutbildning i reservkraft. Tillsammans med deltagare från Älvkarleby kommun, Uppsala kommun och Uppsala brandförsvar har vi stärkt vår förmåga att säkerställa driften och beredskapen i våra fastigheter. Det är viktig kunskap för att trygga samhällsfunktioner vid ett elbortfall.]]></summary>
     </entry>
 </feed>

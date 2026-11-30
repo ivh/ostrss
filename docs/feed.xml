@@ -4,12 +4,19 @@
         <title>Östhammars kommun – Nyheter</title>
         <link>https://www.osthammar.se/nyheter/</link>
         <description>Inofficiellt RSS-flöde för nyheter från Östhammars kommun (osthammar.se). Detta flöde är community-genererat och drivs inte av kommunen.</description>
-        <lastBuildDate>Thu, 26 Nov 2026 12:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 12:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ostrss (https://github.com/ivh/ostrss)</generator>
         <language>sv</language>
         <copyright>Innehåll © Östhammars kommun. Inofficiellt flöde genererat av ostrss.</copyright>
         <atom:link href="https://ivh.github.io/ostrss/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Test av varningslarmet Se Alert - viktigt meddelande till din telefon]]></title>
+            <link>https://www.osthammar.se/nyheter/2026/test-av-varningslarmet-se-alert---viktigt-meddelande-till-din-telefon/</link>
+            <guid>https://www.osthammar.se/nyheter/2026/test-av-varningslarmet-se-alert---viktigt-meddelande-till-din-telefon/</guid>
+            <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[Den 7 december klockan 15 testas varningslarmet SE-Alert för första gången i hela Sverige. Har du en uppdaterad smart mobil kommer du att få en notis med en skarp ljudsignal och vibration. Det gäller även om du har telefonen på ljudlöst.]]></description>
+        </item>
         <item>
             <title><![CDATA[Nya prover tas från vraken i hamnen i Öregrund]]></title>
             <link>https://www.osthammar.se/nyheter/2026/nya-prover-tas-fran-vraken-i-hamnen-i-oregrund/</link>
@@ -72,13 +79,6 @@
             <guid>https://www.osthammar.se/nyheter/2026/valkommen-mika--var-nya-finskasamordare/</guid>
             <pubDate>Thu, 12 Nov 2026 12:00:00 GMT</pubDate>
             <description><![CDATA[Mikas eget intresse för det finska språket har vuxit fram över tid. Nu tar han sig an uppdraget att samordna kommunens arbete inom finskt förvaltningsområde.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Utbildning i reservkraft tryggar viktiga samhällsfunktioner]]></title>
-            <link>https://www.osthammar.se/nyheter/2026/utbildning-i-reservkraft-tryggar-viktiga-samhallsfunktioner/</link>
-            <guid>https://www.osthammar.se/nyheter/2026/utbildning-i-reservkraft-tryggar-viktiga-samhallsfunktioner/</guid>
-            <pubDate>Thu, 12 Nov 2026 12:00:00 GMT</pubDate>
-            <description><![CDATA[Nu har vi genomfört en gedigen tvådagarsutbildning i reservkraft. Tillsammans med deltagare från Älvkarleby kommun, Uppsala kommun och Uppsala brandförsvar har vi stärkt vår förmåga att säkerställa driften och beredskapen i våra fastigheter. Det är viktig kunskap för att trygga samhällsfunktioner vid ett elbortfall.]]></description>
         </item>
     </channel>
 </rss>
