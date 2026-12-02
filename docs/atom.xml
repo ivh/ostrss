@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.osthammar.se/nyheter/</id>
     <title>Östhammars kommun – Nyheter</title>
-    <updated>2026-11-30T12:00:00.000Z</updated>
+    <updated>2026-12-02T12:00:00.000Z</updated>
     <generator>ostrss (https://github.com/ivh/ostrss)</generator>
     <author>
         <name>ostrss (inofficiellt)</name>
@@ -12,6 +12,13 @@
     <link rel="self" href="https://ivh.github.io/ostrss/atom.xml"/>
     <subtitle>Inofficiellt RSS-flöde för nyheter från Östhammars kommun (osthammar.se). Detta flöde är community-genererat och drivs inte av kommunen.</subtitle>
     <rights>Innehåll © Östhammars kommun. Inofficiellt flöde genererat av ostrss.</rights>
+    <entry>
+        <title type="html"><![CDATA[Nya krav på kommuner och regioners beredskap]]></title>
+        <id>https://www.osthammar.se/nyheter/2026/nya-krav-pa-kommuner-och-regioners-beredskap/</id>
+        <link href="https://www.osthammar.se/nyheter/2026/nya-krav-pa-kommuner-och-regioners-beredskap/"/>
+        <updated>2026-12-02T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Regeringen har fattat beslut om en ny lagstiftning kring kommuners och regioners grundläggande beredskap (LKRB). Den nya lagen träder i kraft den 1 januari 2027 och innebär att kommuner och regioner får ett utökat ansvar för att upprätthålla samhällsviktiga verksamheter.]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Test av varningslarmet Se Alert - viktigt meddelande till din telefon]]></title>
         <id>https://www.osthammar.se/nyheter/2026/test-av-varningslarmet-se-alert---viktigt-meddelande-till-din-telefon/</id>
@@ -74,12 +81,5 @@
         <link href="https://www.osthammar.se/nyheter/2026/orange-week---en-vecka-utan-vald/"/>
         <updated>2026-11-13T12:00:00.000Z</updated>
         <summary type="html"><![CDATA[Den 16–22 november sker i Uppsala län över 20 aktiviteter under årets upplaga av kampanjen En vecka fri från våld. Vill du veta mer om hur vi jobbar med stöd till den som är drabbad av våld i nära relationer? Kom och träffa oss på tisdag, kl 15-17, utanför Stora COOP i Östhammar.]]></summary>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Välkommen Mika – vår nya finskasamordare]]></title>
-        <id>https://www.osthammar.se/nyheter/2026/valkommen-mika--var-nya-finskasamordare/</id>
-        <link href="https://www.osthammar.se/nyheter/2026/valkommen-mika--var-nya-finskasamordare/"/>
-        <updated>2026-11-12T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Mikas eget intresse för det finska språket har vuxit fram över tid. Nu tar han sig an uppdraget att samordna kommunens arbete inom finskt förvaltningsområde.]]></summary>
     </entry>
 </feed>
