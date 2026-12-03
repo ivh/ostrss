@@ -4,12 +4,19 @@
         <title>Östhammars kommun – Nyheter</title>
         <link>https://www.osthammar.se/nyheter/</link>
         <description>Inofficiellt RSS-flöde för nyheter från Östhammars kommun (osthammar.se). Detta flöde är community-genererat och drivs inte av kommunen.</description>
-        <lastBuildDate>Wed, 02 Dec 2026 12:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 12:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ostrss (https://github.com/ivh/ostrss)</generator>
         <language>sv</language>
         <copyright>Innehåll © Östhammars kommun. Inofficiellt flöde genererat av ostrss.</copyright>
         <atom:link href="https://ivh.github.io/ostrss/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Följ Östhammars kommuns julkalender på Facebook och Instagram]]></title>
+            <link>https://www.osthammar.se/nyheter/2026/folj-osthammars-kommuns-julkalender-pa-facebook-och-instagram/</link>
+            <guid>https://www.osthammar.se/nyheter/2026/folj-osthammars-kommuns-julkalender-pa-facebook-och-instagram/</guid>
+            <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[Varje dag fram till jul delar vi en historisk bild från någon av kommunens många platser. Bilderna bjuder på glimtar från förr och berättar om hur vår kommun har sett ut och förändrats genom åren. Kanske känner du igen någon av platserna eller har egna minnen att dela med dig av? Följ kalendern, kika på bilderna och var gärna med och berätta din historia i kommentarsfälten.]]></description>
+        </item>
         <item>
             <title><![CDATA[Nya krav på kommuner och regioners beredskap]]></title>
             <link>https://www.osthammar.se/nyheter/2026/nya-krav-pa-kommuner-och-regioners-beredskap/</link>
@@ -72,13 +79,6 @@
             <guid>https://www.osthammar.se/nyheter/2026/dags-att-se-over-sakerheten/</guid>
             <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
             <description><![CDATA[Cyberangrepp sker dagligen mot Sverige och de blir alltmer avancerade. Nationellt cybersäkerhetscenter (NCSC) har gått ut med en uppmaning till verksamheter att skyndsamt se över säkerheten i olika system. Det är en uppmaning som också gäller dig som har teknik uppkopplad i ditt hem.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Orange Week - En vecka utan våld]]></title>
-            <link>https://www.osthammar.se/nyheter/2026/orange-week---en-vecka-utan-vald/</link>
-            <guid>https://www.osthammar.se/nyheter/2026/orange-week---en-vecka-utan-vald/</guid>
-            <pubDate>Fri, 13 Nov 2026 12:00:00 GMT</pubDate>
-            <description><![CDATA[Den 16–22 november sker i Uppsala län över 20 aktiviteter under årets upplaga av kampanjen En vecka fri från våld. Vill du veta mer om hur vi jobbar med stöd till den som är drabbad av våld i nära relationer? Kom och träffa oss på tisdag, kl 15-17, utanför Stora COOP i Östhammar.]]></description>
         </item>
     </channel>
 </rss>
