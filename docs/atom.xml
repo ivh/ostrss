@@ -13,6 +13,13 @@
     <subtitle>Inofficiellt RSS-flöde för nyheter från Östhammars kommun (osthammar.se). Detta flöde är community-genererat och drivs inte av kommunen.</subtitle>
     <rights>Innehåll © Östhammars kommun. Inofficiellt flöde genererat av ostrss.</rights>
     <entry>
+        <title type="html"><![CDATA[Varning för falska SMS]]></title>
+        <id>https://www.osthammar.se/nyheter/2026/varning-for-falska-sms/</id>
+        <link href="https://www.osthammar.se/nyheter/2026/varning-for-falska-sms/"/>
+        <updated>2026-12-07T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Falska telefonmeddelanden, i form av SMS, har skickats till privatpersoners telefoner. Avsändaren påstår sig sig komma från Östhammars kommun. Detta är felaktigt och vi varnar för att klicka på den länk som finns i SMS:en.]]></summary>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Bidrag möjliggör satsning på bygdegård som särskild samlingsplats]]></title>
         <id>https://www.osthammar.se/nyheter/2026/bidrag-mojliggor-satsning-pa-bygdegard-som-sarskild-samlingsplats/</id>
         <link href="https://www.osthammar.se/nyheter/2026/bidrag-mojliggor-satsning-pa-bygdegard-som-sarskild-samlingsplats/"/>
@@ -74,12 +81,5 @@
         <link href="https://www.osthammar.se/nyheter/2026/att-anlagga-ratt-vatmark-pa-ratt-plats/"/>
         <updated>2026-11-18T12:00:00.000Z</updated>
         <summary type="html"><![CDATA[Funderar du på att anlägga eller restaurera en våtmark på din mark? Välkommen till ett digitalt seminarium den 20 november där du får lära dig mer om våtmarker och deras betydelse. Observera att sista anmälningsdag är i dag, den 18 november!]]></summary>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Vattenavstängning i Östhammar]]></title>
-        <id>https://www.osthammar.se/nyheter/2026/vattenavstangning-i-osthammar/</id>
-        <link href="https://www.osthammar.se/nyheter/2026/vattenavstangning-i-osthammar/"/>
-        <updated>2026-11-17T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[UPPDATERAD 17/11 kl 11:58: Gästrike Vatten meddelar att driftstörningen vid Kristoffersgatan samt Kungsgatan i Östhammar är åtgärdad och vattentillförseln fungera som den ska igen.]]></summary>
     </entry>
 </feed>
