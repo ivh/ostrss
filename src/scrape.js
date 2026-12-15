@@ -34,14 +34,37 @@ function squish(s) {
   return s.replace(/\s+/g, " ").trim();
 }
 
-async function scrape() {
-  const res = await fetch(NEWS_URL, {
-    headers: { "User-Agent": USER_AGENT, Accept: "text/html" },
-  });
-  if (!res.ok) {
-    throw new Error(`Fetch failed: HTTP ${res.status} ${res.statusText}`);
+function describeError(err) {
+  return err.cause ? `${err.message} (${err.cause.code || err.cause.message || err.cause})` : err.message;
+}
+
+// The site occasionally stalls requests from GitHub runners; without a timeout,
+// undici waits its default 300 s for headers and then fails the whole run.
+async function fetchHtml(url, attempts = 3, timeoutMs = 30_000) {
+  for (let i = 1; ; i++) {
+    try {
+      const res = await fetch(url, {
+        headers: { "User-Agent": USER_AGENT, Accept: "text/html" },
+        signal: AbortSignal.timeout(timeoutMs),
+      });
+      if (!res.ok) {
+        const err = new Error(`HTTP ${res.status} ${res.statusText}`);
+        err.retryable = res.status >= 500 || res.status === 429;
+        throw err;
+      }
+      return await res.text();
+    } catch (err) {
+      if (i >= attempts || err.retryable === false) {
+        throw new Error(`Fetch failed after ${i} attempt(s): ${describeError(err)}`);
+      }
+      console.warn(`WARN: attempt ${i}/${attempts} failed: ${describeError(err)}; retrying.`);
+      await new Promise((r) => setTimeout(r, 10_000 * i));
+    }
   }
-  const html = await res.text();
+}
+
+async function scrape() {
+  const html = await fetchHtml(NEWS_URL);
   const $ = cheerio.load(html);
 
   const items = [];
