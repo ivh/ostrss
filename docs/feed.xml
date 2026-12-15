@@ -4,12 +4,19 @@
         <title>Östhammars kommun – Nyheter</title>
         <link>https://www.osthammar.se/nyheter/</link>
         <description>Inofficiellt RSS-flöde för nyheter från Östhammars kommun (osthammar.se). Detta flöde är community-genererat och drivs inte av kommunen.</description>
-        <lastBuildDate>Thu, 10 Dec 2026 12:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 12:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ostrss (https://github.com/ivh/ostrss)</generator>
         <language>sv</language>
         <copyright>Innehåll © Östhammars kommun. Inofficiellt flöde genererat av ostrss.</copyright>
         <atom:link href="https://ivh.github.io/ostrss/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Så säkrar vi tillgången på sjukvårdsprodukter]]></title>
+            <link>https://www.osthammar.se/nyheter/2026/sa-sakrar-vi-tillgangen-pa-sjukvardsprodukter/</link>
+            <guid>https://www.osthammar.se/nyheter/2026/sa-sakrar-vi-tillgangen-pa-sjukvardsprodukter/</guid>
+            <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[Ny lagstiftning ställer krav på kommuner och regioner att lagerhålla sjukvårdsprodukter motsvarande en månads förbrukning. Inköpen finansieras med hjälp av statsbidrag från Socialstyrelsen och Myndigheten för civilt försvar (MCF).]]></description>
+        </item>
         <item>
             <title><![CDATA[Barn- och utbildningsnämnden vill se en ny F–3-skola i Alunda]]></title>
             <link>https://www.osthammar.se/nyheter/2026/barn--och-utbildningsnamnden-vill-se-en-ny-f3-skola-i-alunda/</link>
@@ -72,13 +79,6 @@
             <guid>https://www.osthammar.se/nyheter/2026/test-av-varningslarmet-se-alert---viktigt-meddelande-till-din-telefon/</guid>
             <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
             <description><![CDATA[Den 7 december klockan 15 testas varningslarmet SE-Alert för första gången i hela Sverige. Har du en uppdaterad smart mobil kommer du att få en notis med en skarp ljudsignal och vibration. Det gäller även om du har telefonen på ljudlöst.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Nya prover tas från vraken i hamnen i Öregrund]]></title>
-            <link>https://www.osthammar.se/nyheter/2026/nya-prover-tas-fran-vraken-i-hamnen-i-oregrund/</link>
-            <guid>https://www.osthammar.se/nyheter/2026/nya-prover-tas-fran-vraken-i-hamnen-i-oregrund/</guid>
-            <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
-            <description><![CDATA[Under vecka 46 var länsstyrelsens dykare på plats i hamnen för att undersöka sedan tidigare kända vrakfynd i samband med bryggrenoveringen. Proverna ska ge mer kunskap om vrakens ålder och bakgrund.]]></description>
         </item>
     </channel>
 </rss>
