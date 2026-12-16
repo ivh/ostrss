@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.osthammar.se/nyheter/</id>
     <title>Östhammars kommun – Nyheter</title>
-    <updated>2026-12-15T12:00:00.000Z</updated>
+    <updated>2026-12-16T12:00:00.000Z</updated>
     <generator>ostrss (https://github.com/ivh/ostrss)</generator>
     <author>
         <name>ostrss (inofficiellt)</name>
@@ -12,6 +12,27 @@
     <link rel="self" href="https://ivh.github.io/ostrss/atom.xml"/>
     <subtitle>Inofficiellt RSS-flöde för nyheter från Östhammars kommun (osthammar.se). Detta flöde är community-genererat och drivs inte av kommunen.</subtitle>
     <rights>Innehåll © Östhammars kommun. Inofficiellt flöde genererat av ostrss.</rights>
+    <entry>
+        <title type="html"><![CDATA[Varning för falska besök och SMS]]></title>
+        <id>https://www.osthammar.se/nyheter/2026/varning-for-falska-besok-och-sms/</id>
+        <link href="https://www.osthammar.se/nyheter/2026/varning-for-falska-besok-och-sms/"/>
+        <updated>2026-12-16T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Vi vill varna för bedragare som knackar dörr hos privatpersoner och påstår att de kommer från kommunen. Vi fortsätter också att varna för falska telefonmeddelanden, SMS, som också påstås komma från Östhammars kommun.]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Introduktionsprogram skapar trygghet i förtroendevaldas uppdrag]]></title>
+        <id>https://www.osthammar.se/nyheter/2026/introduktionsprogram-skapar-trygghet-i-fortroendevaldas-uppdrag/</id>
+        <link href="https://www.osthammar.se/nyheter/2026/introduktionsprogram-skapar-trygghet-i-fortroendevaldas-uppdrag/"/>
+        <updated>2026-12-16T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[En bra dialog mellan politiker och tjänstemän är en av förutsättningarna om en organisation ska dra åt samma håll. Därför erbjuds alla förtroendevalda i Östhammars kommunfullmäktige att ta del av olika aktiviteter i ett introduktionsprogram. Den senaste aktiviteten var en förmiddag på temat ”Lär känna din kommun”.]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Så fungerar sophämtningen under jul och nyår]]></title>
+        <id>https://www.osthammar.se/nyheter/2026/sa-fungerar-sophamtningen-under-jul-och-nyar/</id>
+        <link href="https://www.osthammar.se/nyheter/2026/sa-fungerar-sophamtningen-under-jul-och-nyar/"/>
+        <updated>2026-12-16T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[I år har kalendern 53 veckor, det innebär att vecka 53 och vecka 1 är två udda veckor direkt efter varandra. Avfallshämtningen fortsätter enligt ordinarie schema med udda och jämna veckor.]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Så säkrar vi tillgången på sjukvårdsprodukter]]></title>
         <id>https://www.osthammar.se/nyheter/2026/sa-sakrar-vi-tillgangen-pa-sjukvardsprodukter/</id>
@@ -60,26 +81,5 @@
         <link href="https://www.osthammar.se/nyheter/2026/bidrag-mojliggor-satsning-pa-bygdegard-som-sarskild-samlingsplats/"/>
         <updated>2026-12-07T12:00:00.000Z</updated>
         <summary type="html"><![CDATA[Reservkraftverk för el och värme, uppkopplingsmöjligheter och vatten är några av samtalsämnena när Ramhälls egen beredskapsgrupp träffas. Med hjälp av ett bidrag från Bygdegårdarnas riksförbund satsar de på att utveckla ortens bygdegård till en särskild samlingsplats.]]></summary>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Följ Östhammars kommuns julkalender på Facebook och Instagram]]></title>
-        <id>https://www.osthammar.se/nyheter/2026/folj-osthammars-kommuns-julkalender-pa-facebook-och-instagram/</id>
-        <link href="https://www.osthammar.se/nyheter/2026/folj-osthammars-kommuns-julkalender-pa-facebook-och-instagram/"/>
-        <updated>2026-12-03T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Varje dag fram till jul delar vi en historisk bild från någon av kommunens många platser. Bilderna bjuder på glimtar från förr och berättar om hur vår kommun har sett ut och förändrats genom åren. Kanske känner du igen någon av platserna eller har egna minnen att dela med dig av? Följ kalendern, kika på bilderna och var gärna med och berätta din historia i kommentarsfälten.]]></summary>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Nya krav på kommuner och regioners beredskap]]></title>
-        <id>https://www.osthammar.se/nyheter/2026/nya-krav-pa-kommuner-och-regioners-beredskap/</id>
-        <link href="https://www.osthammar.se/nyheter/2026/nya-krav-pa-kommuner-och-regioners-beredskap/"/>
-        <updated>2026-12-02T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Regeringen har fattat beslut om en ny lagstiftning kring kommuners och regioners grundläggande beredskap (LKRB). Den nya lagen träder i kraft den 1 januari 2027 och innebär att kommuner och regioner får ett utökat ansvar för att upprätthålla samhällsviktiga verksamheter.]]></summary>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Test av varningslarmet Se Alert - viktigt meddelande till din telefon]]></title>
-        <id>https://www.osthammar.se/nyheter/2026/test-av-varningslarmet-se-alert---viktigt-meddelande-till-din-telefon/</id>
-        <link href="https://www.osthammar.se/nyheter/2026/test-av-varningslarmet-se-alert---viktigt-meddelande-till-din-telefon/"/>
-        <updated>2026-11-30T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Den 7 december klockan 15 testas varningslarmet SE-Alert för första gången i hela Sverige. Har du en uppdaterad smart mobil kommer du att få en notis med en skarp ljudsignal och vibration. Det gäller även om du har telefonen på ljudlöst.]]></summary>
     </entry>
 </feed>
