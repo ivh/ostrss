@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.osthammar.se/nyheter/</id>
     <title>Östhammars kommun – Nyheter</title>
-    <updated>2026-12-16T12:00:00.000Z</updated>
+    <updated>2026-12-17T12:00:00.000Z</updated>
     <generator>ostrss (https://github.com/ivh/ostrss)</generator>
     <author>
         <name>ostrss (inofficiellt)</name>
@@ -12,6 +12,13 @@
     <link rel="self" href="https://ivh.github.io/ostrss/atom.xml"/>
     <subtitle>Inofficiellt RSS-flöde för nyheter från Östhammars kommun (osthammar.se). Detta flöde är community-genererat och drivs inte av kommunen.</subtitle>
     <rights>Innehåll © Östhammars kommun. Inofficiellt flöde genererat av ostrss.</rights>
+    <entry>
+        <title type="html"><![CDATA[Stöd till föreningar för bättre tillgänglighet]]></title>
+        <id>https://www.osthammar.se/nyheter/2026/stod-till-foreningar-for-battre-tillganglighet/</id>
+        <link href="https://www.osthammar.se/nyheter/2026/stod-till-foreningar-for-battre-tillganglighet/"/>
+        <updated>2026-12-17T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Två föreningar i kommunen får ta del av investerings- och utrustningsbidrag inför 2027. Dannemora ridklubb och PRO Dannemora beviljas sammanlagt drygt 120 000 kronor för investeringar som ska förbättra tillgängligheten i föreningarnas verksamheter.]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Varning för falska besök och SMS]]></title>
         <id>https://www.osthammar.se/nyheter/2026/varning-for-falska-besok-och-sms/</id>
@@ -74,12 +81,5 @@
         <link href="https://www.osthammar.se/nyheter/2026/varning-for-falska-sms/"/>
         <updated>2026-12-07T12:00:00.000Z</updated>
         <summary type="html"><![CDATA[Falska telefonmeddelanden, i form av SMS, har skickats till privatpersoners telefoner. Avsändaren påstår sig sig komma från Östhammars kommun. Detta är felaktigt och vi varnar för att klicka på den länk som finns i SMS:en.]]></summary>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bidrag möjliggör satsning på bygdegård som särskild samlingsplats]]></title>
-        <id>https://www.osthammar.se/nyheter/2026/bidrag-mojliggor-satsning-pa-bygdegard-som-sarskild-samlingsplats/</id>
-        <link href="https://www.osthammar.se/nyheter/2026/bidrag-mojliggor-satsning-pa-bygdegard-som-sarskild-samlingsplats/"/>
-        <updated>2026-12-07T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Reservkraftverk för el och värme, uppkopplingsmöjligheter och vatten är några av samtalsämnena när Ramhälls egen beredskapsgrupp träffas. Med hjälp av ett bidrag från Bygdegårdarnas riksförbund satsar de på att utveckla ortens bygdegård till en särskild samlingsplats.]]></summary>
     </entry>
 </feed>
