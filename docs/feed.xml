@@ -11,6 +11,20 @@
         <copyright>Innehåll © Östhammars kommun. Inofficiellt flöde genererat av ostrss.</copyright>
         <atom:link href="https://ivh.github.io/ostrss/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
+            <title><![CDATA[Våra öppettider under jul och nyår]]></title>
+            <link>https://www.osthammar.se/nyheter/2026/oppettider-under-jul-och-nyar/</link>
+            <guid>https://www.osthammar.se/nyheter/2026/oppettider-under-jul-och-nyar/</guid>
+            <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[Här hittar du information om öppettider och annat som kan vara bra att känna till under helgerna, till exempel journummer, avfallshämtning och tips på jullovsaktiviteter. Vi önskar dig en riktigt god jul och ett gott nytt år!]]></description>
+        </item>
+        <item>
+            <title><![CDATA[Renoveringen av den inre hamnbryggan i Öregrund går framåt]]></title>
+            <link>https://www.osthammar.se/nyheter/2026/renoveringen-av-den-inre-hamnbryggan-i-oregrund-gar-framat/</link>
+            <guid>https://www.osthammar.se/nyheter/2026/renoveringen-av-den-inre-hamnbryggan-i-oregrund-gar-framat/</guid>
+            <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[Det gamla trädäcket är nu helt borttaget och den nya bryggan börjar ta form. Efter årsskiftet väntar även renovering av stenkistorna.]]></description>
+        </item>
+        <item>
             <title><![CDATA[Stöd till föreningar för bättre tillgänglighet]]></title>
             <link>https://www.osthammar.se/nyheter/2026/stod-till-foreningar-for-battre-tillganglighet/</link>
             <guid>https://www.osthammar.se/nyheter/2026/stod-till-foreningar-for-battre-tillganglighet/</guid>
@@ -65,20 +79,6 @@
             <guid>https://www.osthammar.se/nyheter/2026/utbildning-och-ovning-for-en-starkt-cybersakerhet/</guid>
             <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
             <description><![CDATA[Vi har fått utbildning och tillfälle att öva på temat cybersäkerhet. Syftet är att stärka den gemensamma förståelsen för hur cyberrelaterade händelser, samhällsstörningar och nya lagkrav kommer att påverka kommunens verksamheter.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Nu har tillgänglighetsguiden uppdaterats]]></title>
-            <link>https://www.osthammar.se/nyheter/2026/nu-har-tillganglighetsguiden-uppdaterats/</link>
-            <guid>https://www.osthammar.se/nyheter/2026/nu-har-tillganglighetsguiden-uppdaterats/</guid>
-            <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-            <description><![CDATA[Tillgängligheten i Östhammars kommuns offentliga miljöer har inventerats och tillgänglighetsguiden uppdaterats. Den är viktig för att alla ska kunna vara delaktiga i samhället på lika villkor och ett resultat av ett fint samarbete med HSO, en del av Funktionsrätt Sverige.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Varning för falska SMS]]></title>
-            <link>https://www.osthammar.se/nyheter/2026/varning-for-falska-sms/</link>
-            <guid>https://www.osthammar.se/nyheter/2026/varning-for-falska-sms/</guid>
-            <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-            <description><![CDATA[Falska telefonmeddelanden, i form av SMS, har skickats till privatpersoners telefoner. Avsändaren påstår sig sig komma från Östhammars kommun. Detta är felaktigt och vi varnar för att klicka på den länk som finns i SMS:en.]]></description>
         </item>
     </channel>
 </rss>
