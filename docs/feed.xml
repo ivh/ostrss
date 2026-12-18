@@ -4,12 +4,19 @@
         <title>Östhammars kommun – Nyheter</title>
         <link>https://www.osthammar.se/nyheter/</link>
         <description>Inofficiellt RSS-flöde för nyheter från Östhammars kommun (osthammar.se). Detta flöde är community-genererat och drivs inte av kommunen.</description>
-        <lastBuildDate>Thu, 17 Dec 2026 12:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 12:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ostrss (https://github.com/ivh/ostrss)</generator>
         <language>sv</language>
         <copyright>Innehåll © Östhammars kommun. Inofficiellt flöde genererat av ostrss.</copyright>
         <atom:link href="https://ivh.github.io/ostrss/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Instruktörsutbildning på ämnet stoppa livshotande blödning]]></title>
+            <link>https://www.osthammar.se/nyheter/2026/instruktorsutbildning-pa-amnet-stoppa-livshotande-blodning/</link>
+            <guid>https://www.osthammar.se/nyheter/2026/instruktorsutbildning-pa-amnet-stoppa-livshotande-blodning/</guid>
+            <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[Vi vill bli fler som kan hjälpa till att stoppa livshotande blödning. Därför utbildar vi våra undersköterskor och sjuksköterskor till instruktörer, så att de i sin tur kan föra kunskapen vidare till kollegor inom organisationen.]]></description>
+        </item>
         <item>
             <title><![CDATA[Våra öppettider under jul och nyår]]></title>
             <link>https://www.osthammar.se/nyheter/2026/oppettider-under-jul-och-nyar/</link>
@@ -72,13 +79,6 @@
             <guid>https://www.osthammar.se/nyheter/2026/framtidsdrommar-och-nyfikna-fragor-pa-jobbmassan-i-gimo/</guid>
             <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
             <description><![CDATA[Hur söker man jobb i kommunen? Vilka utbildningar behövs och finns det sommarjobb? Det var några av frågorna som Marie Brekke, rekryteringsspecialist, och hennes kollegor fick på Bruksgymnasiets jobb- och utbildningsmässa i Gimo.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Utbildning och övning för en stärkt cybersäkerhet]]></title>
-            <link>https://www.osthammar.se/nyheter/2026/utbildning-och-ovning-for-en-starkt-cybersakerhet/</link>
-            <guid>https://www.osthammar.se/nyheter/2026/utbildning-och-ovning-for-en-starkt-cybersakerhet/</guid>
-            <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-            <description><![CDATA[Vi har fått utbildning och tillfälle att öva på temat cybersäkerhet. Syftet är att stärka den gemensamma förståelsen för hur cyberrelaterade händelser, samhällsstörningar och nya lagkrav kommer att påverka kommunens verksamheter.]]></description>
         </item>
     </channel>
 </rss>
