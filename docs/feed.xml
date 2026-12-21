@@ -4,12 +4,19 @@
         <title>Östhammars kommun – Nyheter</title>
         <link>https://www.osthammar.se/nyheter/</link>
         <description>Inofficiellt RSS-flöde för nyheter från Östhammars kommun (osthammar.se). Detta flöde är community-genererat och drivs inte av kommunen.</description>
-        <lastBuildDate>Fri, 18 Dec 2026 12:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 12:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ostrss (https://github.com/ivh/ostrss)</generator>
         <language>sv</language>
         <copyright>Innehåll © Östhammars kommun. Inofficiellt flöde genererat av ostrss.</copyright>
         <atom:link href="https://ivh.github.io/ostrss/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Mobil trygghetspunkt etablerades på Gräsö]]></title>
+            <link>https://www.osthammar.se/nyheter/2026/mobil-trygghetspunkt-etablerades-pa-graso/</link>
+            <guid>https://www.osthammar.se/nyheter/2026/mobil-trygghetspunkt-etablerades-pa-graso/</guid>
+            <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[Östhammars beredskapsgrupp (ÖBG) har genomfört en övning på södra Gräsö. En mobil trygghetspunkt etablerades så att öborna som drabbats av hårt väder kunde få värme, information och möjlighet att ladda sina telefoner.]]></description>
+        </item>
         <item>
             <title><![CDATA[Instruktörsutbildning på ämnet stoppa livshotande blödning]]></title>
             <link>https://www.osthammar.se/nyheter/2026/instruktorsutbildning-pa-amnet-stoppa-livshotande-blodning/</link>
@@ -72,13 +79,6 @@
             <guid>https://www.osthammar.se/nyheter/2026/barn--och-utbildningsnamnden-vill-se-en-ny-f3-skola-i-alunda/</guid>
             <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
             <description><![CDATA[Barn- och utbildningsnämnden har beslutat att fastställa förvaltningens förslag om dimensionering av en ny skola i Alunda. Förslaget innebär en F–3-skola med plats för 300 elever. Beslutet blir underlag för fortsatt beredning i kommunstyrelsen och beslut i kommunfullmäktige.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Framtidsdrömmar och nyfikna frågor på jobbmässan i Gimo]]></title>
-            <link>https://www.osthammar.se/nyheter/2026/framtidsdrommar-och-nyfikna-fragor-pa-jobbmassan-i-gimo/</link>
-            <guid>https://www.osthammar.se/nyheter/2026/framtidsdrommar-och-nyfikna-fragor-pa-jobbmassan-i-gimo/</guid>
-            <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-            <description><![CDATA[Hur söker man jobb i kommunen? Vilka utbildningar behövs och finns det sommarjobb? Det var några av frågorna som Marie Brekke, rekryteringsspecialist, och hennes kollegor fick på Bruksgymnasiets jobb- och utbildningsmässa i Gimo.]]></description>
         </item>
     </channel>
 </rss>

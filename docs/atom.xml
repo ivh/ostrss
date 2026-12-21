@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.osthammar.se/nyheter/</id>
     <title>Östhammars kommun – Nyheter</title>
-    <updated>2026-12-18T12:00:00.000Z</updated>
+    <updated>2026-12-21T12:00:00.000Z</updated>
     <generator>ostrss (https://github.com/ivh/ostrss)</generator>
     <author>
         <name>ostrss (inofficiellt)</name>
@@ -12,6 +12,13 @@
     <link rel="self" href="https://ivh.github.io/ostrss/atom.xml"/>
     <subtitle>Inofficiellt RSS-flöde för nyheter från Östhammars kommun (osthammar.se). Detta flöde är community-genererat och drivs inte av kommunen.</subtitle>
     <rights>Innehåll © Östhammars kommun. Inofficiellt flöde genererat av ostrss.</rights>
+    <entry>
+        <title type="html"><![CDATA[Mobil trygghetspunkt etablerades på Gräsö]]></title>
+        <id>https://www.osthammar.se/nyheter/2026/mobil-trygghetspunkt-etablerades-pa-graso/</id>
+        <link href="https://www.osthammar.se/nyheter/2026/mobil-trygghetspunkt-etablerades-pa-graso/"/>
+        <updated>2026-12-21T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Östhammars beredskapsgrupp (ÖBG) har genomfört en övning på södra Gräsö. En mobil trygghetspunkt etablerades så att öborna som drabbats av hårt väder kunde få värme, information och möjlighet att ladda sina telefoner.]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Instruktörsutbildning på ämnet stoppa livshotande blödning]]></title>
         <id>https://www.osthammar.se/nyheter/2026/instruktorsutbildning-pa-amnet-stoppa-livshotande-blodning/</id>
@@ -74,12 +81,5 @@
         <link href="https://www.osthammar.se/nyheter/2026/barn--och-utbildningsnamnden-vill-se-en-ny-f3-skola-i-alunda/"/>
         <updated>2026-12-10T12:00:00.000Z</updated>
         <summary type="html"><![CDATA[Barn- och utbildningsnämnden har beslutat att fastställa förvaltningens förslag om dimensionering av en ny skola i Alunda. Förslaget innebär en F–3-skola med plats för 300 elever. Beslutet blir underlag för fortsatt beredning i kommunstyrelsen och beslut i kommunfullmäktige.]]></summary>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Framtidsdrömmar och nyfikna frågor på jobbmässan i Gimo]]></title>
-        <id>https://www.osthammar.se/nyheter/2026/framtidsdrommar-och-nyfikna-fragor-pa-jobbmassan-i-gimo/</id>
-        <link href="https://www.osthammar.se/nyheter/2026/framtidsdrommar-och-nyfikna-fragor-pa-jobbmassan-i-gimo/"/>
-        <updated>2026-12-10T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Hur söker man jobb i kommunen? Vilka utbildningar behövs och finns det sommarjobb? Det var några av frågorna som Marie Brekke, rekryteringsspecialist, och hennes kollegor fick på Bruksgymnasiets jobb- och utbildningsmässa i Gimo.]]></summary>
     </entry>
 </feed>
