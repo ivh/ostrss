@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.osthammar.se/nyheter/</id>
     <title>Östhammars kommun – Nyheter</title>
-    <updated>2026-12-22T12:00:00.000Z</updated>
+    <updated>2026-12-23T12:00:00.000Z</updated>
     <generator>ostrss (https://github.com/ivh/ostrss)</generator>
     <author>
         <name>ostrss (inofficiellt)</name>
@@ -12,6 +12,13 @@
     <link rel="self" href="https://ivh.github.io/ostrss/atom.xml"/>
     <subtitle>Inofficiellt RSS-flöde för nyheter från Östhammars kommun (osthammar.se). Detta flöde är community-genererat och drivs inte av kommunen.</subtitle>
     <rights>Innehåll © Östhammars kommun. Inofficiellt flöde genererat av ostrss.</rights>
+    <entry>
+        <title type="html"><![CDATA[Kraftigt ökad influensaspridning]]></title>
+        <id>https://www.osthammar.se/nyheter/2026/kraftigt-okad-influensaspridning/</id>
+        <link href="https://www.osthammar.se/nyheter/2026/kraftigt-okad-influensaspridning/"/>
+        <updated>2026-12-23T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Smittspridningen av influensa och covid-19 ökar rejält i samhället. Många har redan vaccinerat sig men Folkhälsomyndigheten påminner om att fler behöver vaccinerar sig.]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Jakttorn och lokala presentkort som tack till jägare under vildsvinshelgen]]></title>
         <id>https://www.osthammar.se/nyheter/2026/jakttorn-och-lokala-presentkort-pa-vag-som-tack-till-jaktlag-och-jagare-under-vildsvinshelgen/</id>
@@ -74,12 +81,5 @@
         <link href="https://www.osthammar.se/nyheter/2026/sa-fungerar-sophamtningen-under-jul-och-nyar/"/>
         <updated>2026-12-16T12:00:00.000Z</updated>
         <summary type="html"><![CDATA[I år har kalendern 53 veckor, det innebär att vecka 53 och vecka 1 är två udda veckor direkt efter varandra. Avfallshämtningen fortsätter enligt ordinarie schema med udda och jämna veckor.]]></summary>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Så säkrar vi tillgången på sjukvårdsprodukter]]></title>
-        <id>https://www.osthammar.se/nyheter/2026/sa-sakrar-vi-tillgangen-pa-sjukvardsprodukter/</id>
-        <link href="https://www.osthammar.se/nyheter/2026/sa-sakrar-vi-tillgangen-pa-sjukvardsprodukter/"/>
-        <updated>2026-12-15T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Ny lagstiftning ställer krav på kommuner och regioner att lagerhålla sjukvårdsprodukter motsvarande en månads förbrukning. Inköpen finansieras med hjälp av statsbidrag från Socialstyrelsen och Myndigheten för civilt försvar (MCF).]]></summary>
     </entry>
 </feed>
