@@ -4,12 +4,19 @@
         <title>Östhammars kommun – Nyheter</title>
         <link>https://www.osthammar.se/nyheter/</link>
         <description>Inofficiellt RSS-flöde för nyheter från Östhammars kommun (osthammar.se). Detta flöde är community-genererat och drivs inte av kommunen.</description>
-        <lastBuildDate>Wed, 23 Dec 2026 12:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 12:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ostrss (https://github.com/ivh/ostrss)</generator>
         <language>sv</language>
         <copyright>Innehåll © Östhammars kommun. Inofficiellt flöde genererat av ostrss.</copyright>
         <atom:link href="https://ivh.github.io/ostrss/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Brandtillbud på Olandsgården avhjälpt]]></title>
+            <link>https://www.osthammar.se/nyheter/2026/brandtillbud-pa-olandsgarden-avhjalpt/</link>
+            <guid>https://www.osthammar.se/nyheter/2026/brandtillbud-pa-olandsgarden-avhjalpt/</guid>
+            <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[Det började brinna i ett element på Olandsgården, som är ett särskilt boende i Alunda, på julaftonsmorgonen. Brandförsvaret kunde snabbt släcka elden och inga personer har kommit till skada.]]></description>
+        </item>
         <item>
             <title><![CDATA[Kraftigt ökad influensaspridning]]></title>
             <link>https://www.osthammar.se/nyheter/2026/kraftigt-okad-influensaspridning/</link>
@@ -72,13 +79,6 @@
             <guid>https://www.osthammar.se/nyheter/2026/introduktionsprogram-skapar-trygghet-i-fortroendevaldas-uppdrag/</guid>
             <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
             <description><![CDATA[En bra dialog mellan politiker och tjänstemän är en av förutsättningarna om en organisation ska dra åt samma håll. Därför erbjuds alla förtroendevalda i Östhammars kommunfullmäktige att ta del av olika aktiviteter i ett introduktionsprogram. Den senaste aktiviteten var en förmiddag på temat ”Lär känna din kommun”.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Så fungerar sophämtningen under jul och nyår]]></title>
-            <link>https://www.osthammar.se/nyheter/2026/sa-fungerar-sophamtningen-under-jul-och-nyar/</link>
-            <guid>https://www.osthammar.se/nyheter/2026/sa-fungerar-sophamtningen-under-jul-och-nyar/</guid>
-            <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-            <description><![CDATA[I år har kalendern 53 veckor, det innebär att vecka 53 och vecka 1 är två udda veckor direkt efter varandra. Avfallshämtningen fortsätter enligt ordinarie schema med udda och jämna veckor.]]></description>
         </item>
     </channel>
 </rss>
